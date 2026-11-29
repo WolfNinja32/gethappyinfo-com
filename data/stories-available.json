@@ -1161,15 +1161,6 @@
     "added": "2026-11-25"
   },
   {
-    "url": "https://www.goodnewsnetwork.org/for-this-nyc-restaurant-owner-thanksgiving-comes-every-wednesday",
-    "key": "goodnewsnetwork.org/for-this-nyc-restaurant-owner-thanksgiving-comes-every-wednesday",
-    "title": "For This NYC Restaurant Owner, Thanksgiving Comes Every Wednesday",
-    "fingerprint": "comes every nyc owner restaurant thanksgiving wednesday",
-    "topic": "inspiring",
-    "excerpt": "This story came to us from PassItOn.com, which is part of The Foundation for a Better Life. Their goal is to offer inspirational messages to people everywhere as a contribution toward promoting universal values, good role models and a better life. While others were getting ready for Thanksgiving, Ali Riza Dogan was out on his",
-    "added": "2026-11-27"
-  },
-  {
     "url": "https://www.goodnewsnetwork.org/texans-work-for-free-on-farms-that-arent-theirs-to-send-others-kids-to-college",
     "key": "goodnewsnetwork.org/texans-work-for-free-on-farms-that-arent-theirs-to-send-others-kids-to-college",
     "title": "Texans Work for Free on Farms That Aren\u2019t Theirs to Send Others\u2019 Kids to College",
@@ -1213,5 +1204,14 @@
     "topic": "science",
     "excerpt": "Studies examining US road intersections seem to suggest that colorful pavement art paired with other safety improvements make people safer drivers. For example, colorful crosswalks or bike lanes saw 32% fewer car collisions and 52% fewer crashes involving pedestrians and bicyclists. Just as interesting, one of the studies found that drivers were more likely to",
     "added": "2026-11-28"
+  },
+  {
+    "url": "https://www.goodnewsnetwork.org/nanoscale-robots-deliver-lifesaving-treatments-to-brain",
+    "key": "goodnewsnetwork.org/nanoscale-robots-deliver-lifesaving-treatments-to-brain",
+    "title": "Nanoscale \u2018Robots\u2019 Deliver Lifesaving Treatments to the Brain \u2013Then Biodegrade Afterward",
+    "fingerprint": "afterward biodegrade brain deliver lifesaving nanoscale robots treatments",
+    "topic": "health",
+    "excerpt": "Tiny \u201crobots\u201d that can deliver lifesaving treatments to the brain have been developed. The bots\u2014which look like miniature asymmetric balloons\u2014can treat neurological disorders as well as diseases like cancer, reports the Caltech scientists. The human brain has several layers of protection to help keep it safe from dangerous invaders, but one of those safeguards (the",
+    "added": "2026-11-29"
   }
 ]
