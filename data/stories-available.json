@@ -351,15 +351,6 @@
     "added": "2026-11-27"
   },
   {
-    "url": "https://www.goodnewsnetwork.org/vending-machine-lets-anyone-in-the-country-volunteer-to-distribute-aid-to-homeless",
-    "key": "goodnewsnetwork.org/vending-machine-lets-anyone-in-the-country-volunteer-to-distribute-aid-to-homeless",
-    "title": "Vending Machine Lets Anyone in the Country Volunteer to Distribute Aid to Homeless",
-    "fingerprint": "aid anyone country distribute homeless lets machine vending volunteer",
-    "topic": "inspiring",
-    "excerpt": "In a viral video, a man and his dog walk up to what appears to be a red Amazon postal locker, but instead of pulling out a parcel, he pulls out a blanket, a meal, and a bag of dog food. The man was a homeless resident of Tulsa, Oklahoma, and the red kiosk wasn\u2019t",
-    "added": "2026-11-28"
-  },
-  {
     "url": "https://www.goodnewsnetwork.org/2-of-the-worlds-largest-rice-producers-ban-toxic-pesticide-linked-to-suicide",
     "key": "goodnewsnetwork.org/2-of-the-worlds-largest-rice-producers-ban-toxic-pesticide-linked-to-suicide",
     "title": "2 of the World\u2019s Largest Rice Producers Ban Toxic Pesticide Linked to Suicide",
@@ -1177,5 +1168,32 @@
     "topic": "science",
     "excerpt": "A changing climate seems to be shortening Africa\u2019s dry season, resulting in less land scorched during the wildfire season according to new science. For all the column inches devoted to the record wildfire seasons in France, Spain, or the Amazon, it is still and has always been Africa that\u2019s the center of world wildfires. 70%",
     "added": "2026-11-30"
+  },
+  {
+    "url": "https://www.goodnewsnetwork.org/assistance-dog-receives-dogtorate",
+    "key": "goodnewsnetwork.org/assistance-dog-receives-dogtorate",
+    "title": "Service Dog Receives \u2018Dogtorate,\u2019 for Helping Owner Through University",
+    "fingerprint": "dog dogtorate helping owner receives service through university",
+    "topic": "animals",
+    "excerpt": "When Dr. Jan Hanson walked across the stage to receive her Doctorate in Education from York St John University, her assistance dog McGee walked beside her\u2014wearing a matching navy academic gown with gold trim. The university created a special \u201cDogtor of Education\u201d certificate for the black Lurcher (a mix between a sighthound like a",
+    "added": "2026-12-01"
+  },
+  {
+    "url": "https://www.goodnewsnetwork.org/london-cabbies-volunteer-to-take-sick-children-on-tour-of-the-citys-christmas-lights",
+    "key": "goodnewsnetwork.org/london-cabbies-volunteer-to-take-sick-children-on-tour-of-the-citys-christmas-lights",
+    "title": "London Cabbies Volunteer to Take Sick Children on Tour of the City\u2019s Christmas Lights",
+    "fingerprint": "cabbies children christmas city lights london sick take tour volunteer",
+    "topic": "inspiring",
+    "excerpt": "For just a few hours, 28 London black cabs were transformed into festive sleighs as the drivers took sick children around the city to see its famous Christmas lights. Taxi drivers volunteered their time in mid-November to take young patients at Great Ormond Street Hospital (GOSH) and their families on a special sightseeing tour of",
+    "added": "2026-12-01"
+  },
+  {
+    "url": "https://www.goodnewsnetwork.org/rubiks-cube-molecule-puts-the-stretch-into-next-gen-semiconductors",
+    "key": "goodnewsnetwork.org/rubiks-cube-molecule-puts-the-stretch-into-next-gen-semiconductors",
+    "title": "\u2018Rubik\u2019s Cube Molecule\u2019 Promises Shapeshifting Semiconductors for Biotechnology",
+    "fingerprint": "biotechnology cube molecule promises rubik semiconductors shapeshifting",
+    "topic": "science",
+    "excerpt": "In a potential eureka moment, Canadian scientists have identified a molecule that is both good at conducting electricity and flexible enough to bend like natural tissues. The result is the makings of a next-generation semiconductor that can reorganize its shape\u2014hence the Rubik\u2019s cube moniker\u2014and significantly advance the efficiency of biotechnology solutions. \u201cIf we want to",
+    "added": "2026-12-01"
   }
 ]
