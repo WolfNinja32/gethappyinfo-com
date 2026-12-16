@@ -1,14 +1,5 @@
 [
   {
-    "url": "https://www.goodnewsnetwork.org/two-of-last-wild-ecosystems-untouched-by-humans-declared-new-sanctuaries",
-    "key": "goodnewsnetwork.org/two-of-last-wild-ecosystems-untouched-by-humans-declared-new-sanctuaries",
-    "title": "Two of the \u2018Last Wild Ecosystems\u2019 Untouched by Humans Are Declared New Sanctuaries",
-    "fingerprint": "declared ecosystems humans last sanctuaries two untouched wild",
-    "topic": "earth",
-    "excerpt": "Some of the \u201cvery last wild and healthy ecosystems\u201d unblemished by humans have been discovered in the remote atolls of the Pacific Ocean teeming with life. Scientists wrote in a new study that, although humans have left their mark on virtually every place on the planet, a few very remote islands of coral may be",
-    "added": "2026-11-15"
-  },
-  {
     "url": "https://www.goodnewsnetwork.org/world-first-bone-marrow-transplant-successfully-treats-non-malignant-disease",
     "key": "goodnewsnetwork.org/world-first-bone-marrow-transplant-successfully-treats-non-malignant-disease",
     "title": "World-First Bone Marrow Transplant Successfully Treats Non-Malignant Disease",
@@ -1296,15 +1287,6 @@
     "added": "2026-12-12"
   },
   {
-    "url": "https://www.goodnewsnetwork.org/facebook-post-kidney-transplants-pinellas-teachers",
-    "key": "goodnewsnetwork.org/facebook-post-kidney-transplants-pinellas-teachers",
-    "title": "Two Lifesaving Kidney Transplants Sparked by a Single Facebook Post",
-    "fingerprint": "facebook kidney lifesaving post single sparked transplants two",
-    "topic": "inspiring",
-    "excerpt": "A single Facebook post from a Florida teacher set off a chain reaction, resulting in two life-saving kidney transplants. Kathy DeBellis, a Seminole High School AP History teacher, has polycystic kidney disease and knew a transplant would eventually be necessary. Facing dialysis without one, she shared her story on Facebook earlier this year, according to",
-    "added": "2026-12-12"
-  },
-  {
     "url": "https://www.goodnewsnetwork.org/nasas-newest-space-telescope-debuts-its-incredible-wide-angle-views-of-the-universe",
     "key": "goodnewsnetwork.org/nasas-newest-space-telescope-debuts-its-incredible-wide-angle-views-of-the-universe",
     "title": "Newest Space Telescope Begins Hunt for Dark Matter with Widest and Sharpest Field of View Yet",
@@ -1402,5 +1384,41 @@
     "topic": "earth",
     "excerpt": "A green ridge above Hanalei Bay, Hawaii, that was once the site of a proposed 86-unit resort is now a permanent preserve. Under the care of a local nonprofit, it will keep a centuries-old Hawaiian fishpond, endangered waterbirds, and the shoreline path residents use to fish and gather. A record gift to Hawai\u02bbi Land Trust",
     "added": "2026-12-15"
+  },
+  {
+    "url": "https://www.goodnewsnetwork.org/mother-dingo-flags-down-motorist-to-help-rescue-her-pup-buried-alive",
+    "key": "goodnewsnetwork.org/mother-dingo-flags-down-motorist-to-help-rescue-her-pup-buried-alive",
+    "title": "Mother Dingo Flags Down Motorist to Help Rescue Her Pup, Buried Alive",
+    "fingerprint": "alive buried dingo flags help mother motorist pup rescue",
+    "topic": "animals",
+    "excerpt": "In order to save her pup from being buried alive, a mother dingo in an Australian desert had to play man\u2019s best friend. Behind the wheel of his vehicle, Chris Wallace noticed the animal behaving strangely. What he didn\u2019t know was that she was deliberately trying to flag him down. She led Wallace to",
+    "added": "2026-12-16"
+  },
+  {
+    "url": "https://www.goodnewsnetwork.org/teen-make-a-wish-feeds-homeless-gofundme",
+    "key": "goodnewsnetwork.org/teen-make-a-wish-feeds-homeless-gofundme",
+    "title": "Teen Cancer Survivor Gives Away Make-A-Wish Wish to Help the Unhoused, Inspiring Others to Pay It Forward",
+    "fingerprint": "away cancer forward gives help inspiring make others pay survivor teen unhoused wish",
+    "topic": "inspiring",
+    "excerpt": "After beating cancer, 14-year-old Jude Baker of Summerville, Georgia, could have wished for anything when Make-A-Wish came knocking. Instead, he chose to feed and supply more than 300 people experiencing homelessness with the essentials many take for granted. Baker was 12 when he was diagnosed with Ewing sarcoma, a rare and aggressive cancer, according to",
+    "added": "2026-12-16"
+  },
+  {
+    "url": "https://www.goodnewsnetwork.org/two-of-last-wild-ecosystems-untouched-by-humans-declared-new-sanctuaries",
+    "key": "goodnewsnetwork.org/two-of-last-wild-ecosystems-untouched-by-humans-declared-new-sanctuaries",
+    "title": "Two of the \u2018Last Wild Ecosystems\u2019 Untouched by Humans Are Declared New Sanctuaries",
+    "fingerprint": "declared ecosystems humans last sanctuaries two untouched wild",
+    "topic": "earth",
+    "excerpt": "Some of the \u201cvery last wild and healthy ecosystems\u201d unblemished by humans have been discovered in the remote atolls of the Pacific Ocean teeming with life. Scientists wrote in a new study that, although humans have left their mark on virtually every place on the planet, a few very remote islands of coral may be",
+    "added": "2026-12-16"
+  },
+  {
+    "url": "https://www.goodnewsnetwork.org/scientists-help-tobacco-turn-over-new-leaf-as-a-producer-of-critical-chemo-drug",
+    "key": "goodnewsnetwork.org/scientists-help-tobacco-turn-over-new-leaf-as-a-producer-of-critical-chemo-drug",
+    "title": "Scientists Help Tobacco Turn Over New Leaf as a Producer of Critical Chemo Drug",
+    "fingerprint": "chemo critical drug help leaf producer scientists tobacco turn",
+    "topic": "science",
+    "excerpt": "At the root of more cancer diagnoses than perhaps any other source, a new study is offering the tobacco plant a chance to turn over a new leaf by helping fight cancer rather than cause it. A team at the University of Copenhagen has successfully engineered a tobacco relative to produce paclitaxel, one of the",
+    "added": "2026-12-16"
   }
 ]
