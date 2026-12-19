@@ -1,14 +1,5 @@
 [
   {
-    "url": "https://www.goodnewsnetwork.org/west-coasts-first-ever-sea-turtle-hatchlings-released-into-the-pacific-look",
-    "key": "goodnewsnetwork.org/west-coasts-first-ever-sea-turtle-hatchlings-released-into-the-pacific-look",
-    "title": "West Coast\u2019s First Ever Sea Turtle Hatchlings Released into the Pacific (LOOK)",
-    "fingerprint": "coast ever first hatchlings look pacific released sea turtle west",
-    "topic": "animals",
-    "excerpt": "Olive ridley sea turtle hatchlings saved from an approaching storm in California were released into the wild over the weekend. It was late September when a female turtle climbed out of the sea, dug a nest on the beach, deposited her clutch, and slipped back into the water leaving nothing but a small trail in",
-    "added": "2026-11-18"
-  },
-  {
     "url": "https://www.goodnewsnetwork.org/this-blue-whale-population-grew-1000-since-the-end-of-whaling",
     "key": "goodnewsnetwork.org/this-blue-whale-population-grew-1000-since-the-end-of-whaling",
     "title": "This Blue Whale Population Grew 1,000% Since the End of Antarctic Whaling",
@@ -1350,15 +1341,6 @@
     "added": "2026-12-16"
   },
   {
-    "url": "https://www.goodnewsnetwork.org/teen-make-a-wish-feeds-homeless-gofundme",
-    "key": "goodnewsnetwork.org/teen-make-a-wish-feeds-homeless-gofundme",
-    "title": "Teen Cancer Survivor Gives Away Make-A-Wish Wish to Help the Unhoused, Inspiring Others to Pay It Forward",
-    "fingerprint": "away cancer forward gives help inspiring make others pay survivor teen unhoused wish",
-    "topic": "inspiring",
-    "excerpt": "After beating cancer, 14-year-old Jude Baker of Summerville, Georgia, could have wished for anything when Make-A-Wish came knocking. Instead, he chose to feed and supply more than 300 people experiencing homelessness with the essentials many take for granted. Baker was 12 when he was diagnosed with Ewing sarcoma, a rare and aggressive cancer, according to",
-    "added": "2026-12-16"
-  },
-  {
     "url": "https://www.goodnewsnetwork.org/two-of-last-wild-ecosystems-untouched-by-humans-declared-new-sanctuaries",
     "key": "goodnewsnetwork.org/two-of-last-wild-ecosystems-untouched-by-humans-declared-new-sanctuaries",
     "title": "Two of the \u2018Last Wild Ecosystems\u2019 Untouched by Humans Are Declared New Sanctuaries",
@@ -1447,5 +1429,32 @@
     "topic": "earth",
     "excerpt": "2 prominent chemical compounds prohibited under international law over health concerns are being found at substantially lower concentrations in England\u2019s rivers. Concentrations of these so-called \u2018forever chemicals\u2019 falling 30% in water and 49% in fish was \u201cbrilliant to see,\u201d one researcher told the BBC, saying it was a marker for \u201chow far we have come.\u201d",
     "added": "2026-12-18"
+  },
+  {
+    "url": "https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco",
+    "key": "goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco",
+    "title": "Critically-Endangered Crocodile Reintroduction Celebrated as \u2018Miracle on the Orinoco\u2019",
+    "fingerprint": "celebrated critically crocodile endangered miracle orinoco reintroduction",
+    "topic": "animals",
+    "excerpt": "One of the world\u2019s most endangered reptiles has been given a massive chance to reestablish itself in the wild, as Colombian authorities have released 19 adult Orinoco crocodiles back into the mighty river. Calling it the \u201cMiracle on the Orinoco,\u201d it was the first-ever reintroduction of large, sexually mature animals weighing more than 550 pounds",
+    "added": "2026-12-19"
+  },
+  {
+    "url": "https://www.goodnewsnetwork.org/west-coasts-first-ever-sea-turtle-hatchlings-released-into-the-pacific-look",
+    "key": "goodnewsnetwork.org/west-coasts-first-ever-sea-turtle-hatchlings-released-into-the-pacific-look",
+    "title": "West Coast\u2019s First Ever Sea Turtle Hatchlings Released into the Pacific (LOOK)",
+    "fingerprint": "coast ever first hatchlings look pacific released sea turtle west",
+    "topic": "animals",
+    "excerpt": "Olive ridley sea turtle hatchlings saved from an approaching storm in California were released into the wild over the weekend. It was late September when a female turtle climbed out of the sea, dug a nest on the beach, deposited her clutch, and slipped back into the water leaving nothing but a small trail in",
+    "added": "2026-12-19"
+  },
+  {
+    "url": "https://www.goodnewsnetwork.org/built-by-galileo-the-newly-discovered-words-changing-the-history-of-the-telescope",
+    "key": "goodnewsnetwork.org/built-by-galileo-the-newly-discovered-words-changing-the-history-of-the-telescope",
+    "title": "\u2018Built by Galileo\u2019\u2013the Newly-Discovered Words Changing the History of the Telescope",
+    "fingerprint": "built changing discovered galileo history newly telescope words",
+    "topic": "science",
+    "excerpt": "A potentially history-altering finding by researchers suggests that the famous astronomer Galileo Galilei built, or at least conceived of, the 4-lens telescope decades before its eventual adoption across Europe. The finding comes in the form of a previously unknown, 17th-century description of a 4-lens telescope attributed to Galileo, discovered in the National Archives of Spain.",
+    "added": "2026-12-19"
   }
 ]
