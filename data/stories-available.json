@@ -1,32 +1,5 @@
 [
   {
-    "url": "https://www.goodnewsnetwork.org/this-blue-whale-population-grew-1000-since-the-end-of-whaling",
-    "key": "goodnewsnetwork.org/this-blue-whale-population-grew-1000-since-the-end-of-whaling",
-    "title": "This Blue Whale Population Grew 1,000% Since the End of Antarctic Whaling",
-    "fingerprint": "000 antarctic blue end grew population since whale whaling",
-    "topic": "animals",
-    "excerpt": "Antarctic blue whales have increased in number 1,000% since 1973 when the harpoons were finally hung up for good. Growing from just 418 whales to 4,018, the superb recovery has averaged 4.5% per year. Though the International Whaling Commission banned the killing of Antarctic blue whales in 1964, illegal whaling continued until 1973. These long-lived animals\u2014the",
-    "added": "2026-11-19"
-  },
-  {
-    "url": "https://www.goodnewsnetwork.org/scientists-cure-deadly-brain-tumors-in-every-mouse-tested-with-new-cancer-therapy",
-    "key": "goodnewsnetwork.org/scientists-cure-deadly-brain-tumors-in-every-mouse-tested-with-new-cancer-therapy",
-    "title": "Scientists \u2018Cure\u2019 Deadly Brain Tumors in Every Mouse Tested with New Cancer Therapy",
-    "fingerprint": "brain cancer cure deadly every mouse scientists tested therapy tumors",
-    "topic": "health",
-    "excerpt": "In experiments involving mice, scientists successfully eliminated an aggressive childhood brain cancer while also providing lasting protection. The scientists, from UC San Francisco, utilized a new type of immune cell therapy that activates only after entering the brain, allowing it to attack cancer while remaining inactive elsewhere in the body. When researchers introduced cancer cells",
-    "added": "2026-11-19"
-  },
-  {
-    "url": "https://www.goodnewsnetwork.org/students-fighting-to-save-poached-plant-species-that-only-exists-near-their-campus",
-    "key": "goodnewsnetwork.org/students-fighting-to-save-poached-plant-species-that-only-exists-near-their-campus",
-    "title": "Students Fighting to Save Poached Plant Species That Only Exists in Near Their Campus",
-    "fingerprint": "campus exists fighting near only plant poached save species students",
-    "topic": "earth",
-    "excerpt": "Scientists at Santa Clara University are sparing no effort to save a one-of-a-kind wildflower as unique as their county. Commonly known as the Santa Clara Valley \u201cliveforever,\u201d this flowering succulent is a vital food source for pollinators, but also one of the most poached wild plants in the state. Not far from Silicon Valley, the",
-    "added": "2026-11-19"
-  },
-  {
     "url": "https://www.goodnewsnetwork.org/over-100-cave-bear-skeletons-found-in-sensational-discovery-by-alpine-guide",
     "key": "goodnewsnetwork.org/over-100-cave-bear-skeletons-found-in-sensational-discovery-by-alpine-guide",
     "title": "Over 100 Cave Bear Skeletons Found in \u2018Sensational\u2019 Discovery by Alpine Guide",
@@ -1359,15 +1332,6 @@
     "added": "2026-12-16"
   },
   {
-    "url": "https://www.goodnewsnetwork.org/mackenzie-scott-feeding-america-food-banks",
-    "key": "goodnewsnetwork.org/mackenzie-scott-feeding-america-food-banks",
-    "title": "Food Banks Nationwide See Millions of Dollars After Mackenzie Scott\u2019s Record $1 Billion Donation",
-    "fingerprint": "banks billion dollars donation food mackenzie millions nationwide record scott see",
-    "topic": "inspiring",
-    "excerpt": "Food banks across the country are learning how much of MacKenzie Scott\u2019s record $1 billion gift to Feeding America is coming their way, and many are already planning more food, deliveries and meals for neighbors. Feeding America, the nation\u2019s largest network of hunger-relief groups, announced the gift on Tuesday, Dec. 15. The $1 billion in",
-    "added": "2026-12-17"
-  },
-  {
     "url": "https://www.goodnewsnetwork.org/food-allergy-rates-have-fallen-by-one-third-10-years-after-new-infant-guidelines",
     "key": "goodnewsnetwork.org/food-allergy-rates-have-fallen-by-one-third-10-years-after-new-infant-guidelines",
     "title": "Food Allergy Rates Have Fallen by One-Third 10 Years After New Infant Guidelines",
@@ -1456,5 +1420,41 @@
     "topic": "science",
     "excerpt": "A potentially history-altering finding by researchers suggests that the famous astronomer Galileo Galilei built, or at least conceived of, the 4-lens telescope decades before its eventual adoption across Europe. The finding comes in the form of a previously unknown, 17th-century description of a 4-lens telescope attributed to Galileo, discovered in the National Archives of Spain.",
     "added": "2026-12-19"
+  },
+  {
+    "url": "https://www.goodnewsnetwork.org/this-blue-whale-population-grew-1000-since-the-end-of-whaling",
+    "key": "goodnewsnetwork.org/this-blue-whale-population-grew-1000-since-the-end-of-whaling",
+    "title": "This Blue Whale Population Grew 1,000% Since the End of Antarctic Whaling",
+    "fingerprint": "000 antarctic blue end grew population since whale whaling",
+    "topic": "animals",
+    "excerpt": "Antarctic blue whales have increased in number 1,000% since 1973 when the harpoons were finally hung up for good. Growing from just 418 whales to 4,018, the superb recovery has averaged 4.5% per year. Though the International Whaling Commission banned the killing of Antarctic blue whales in 1964, illegal whaling continued until 1973. These long-lived animals\u2014the",
+    "added": "2026-12-20"
+  },
+  {
+    "url": "https://www.goodnewsnetwork.org/hearing-test-may-detect-deadly-diseases-like-cancer",
+    "key": "goodnewsnetwork.org/hearing-test-may-detect-deadly-diseases-like-cancer",
+    "title": "Hearing Test May Detect Deadly Diseases Like Cancer Before Other Symptoms Show",
+    "fingerprint": "cancer deadly detect diseases hearing like may other show symptoms test",
+    "topic": "health",
+    "excerpt": "A hearing test may help detect potentially deadly diseases \u2013 including cancer \u2013 before other symptoms show, according to new research. The American engineer who developed the system says noise sensitivity can be an \u201cearly indicator\u201d of several health conditions, such as brain tumors and an irregular heartbeat. When Bonnie Schnitta was an acoustic engineer",
+    "added": "2026-12-20"
+  },
+  {
+    "url": "https://www.goodnewsnetwork.org/scientists-cure-deadly-brain-tumors-in-every-mouse-tested-with-new-cancer-therapy",
+    "key": "goodnewsnetwork.org/scientists-cure-deadly-brain-tumors-in-every-mouse-tested-with-new-cancer-therapy",
+    "title": "Scientists \u2018Cure\u2019 Deadly Brain Tumors in Every Mouse Tested with New Cancer Therapy",
+    "fingerprint": "brain cancer cure deadly every mouse scientists tested therapy tumors",
+    "topic": "health",
+    "excerpt": "In experiments involving mice, scientists successfully eliminated an aggressive childhood brain cancer while also providing lasting protection. The scientists, from UC San Francisco, utilized a new type of immune cell therapy that activates only after entering the brain, allowing it to attack cancer while remaining inactive elsewhere in the body. When researchers introduced cancer cells",
+    "added": "2026-12-20"
+  },
+  {
+    "url": "https://www.goodnewsnetwork.org/students-fighting-to-save-poached-plant-species-that-only-exists-near-their-campus",
+    "key": "goodnewsnetwork.org/students-fighting-to-save-poached-plant-species-that-only-exists-near-their-campus",
+    "title": "Students Fighting to Save Poached Plant Species That Only Exists Near Their Campus",
+    "fingerprint": "campus exists fighting near only plant poached save species students",
+    "topic": "earth",
+    "excerpt": "Scientists at Santa Clara University are sparing no effort to save a one-of-a-kind wildflower as unique as their county. Commonly known as the Santa Clara Valley \u201cliveforever,\u201d this flowering succulent is a vital food source for pollinators, but also one of the most poached wild plants in the state. Not far from Silicon Valley, the",
+    "added": "2026-12-20"
   }
 ]
