@@ -1,14 +1,5 @@
 [
   {
-    "url": "https://www.goodnewsnetwork.org/first-human-trial-to-slash-bad-cholesterol-by-50pt-with-one-crispr-injection",
-    "key": "goodnewsnetwork.org/first-human-trial-to-slash-bad-cholesterol-by-50pt-with-one-crispr-injection",
-    "title": "First Human Trial to Slash Bad Cholesterol by 50% With One Injection of CRISPR Gene-Editing Therapy",
-    "fingerprint": "50 bad cholesterol crispr editing first gene human injection one slash therapy trial",
-    "topic": "health",
-    "excerpt": "A one-time infusion of CRISPR gene editing therapy slashed dangerous cholesterol by 52%, with the patients still experiencing the benefit 12 months after initial treatment, and without side effects. The Cleveland Clinic in Ohio reported that their Phase 1 human trial showed a one-time infusion of a gene-editing therapy using CRISPR-Cas9 was effective and safe",
-    "added": "2026-11-22"
-  },
-  {
     "url": "https://www.goodnewsnetwork.org/new-way-to-treat-severe-thumb-arthritis-with-joint-replacement",
     "key": "goodnewsnetwork.org/new-way-to-treat-severe-thumb-arthritis-with-joint-replacement",
     "title": "New Method Treats Severe Thumb Arthritis With Joint Replacement \u2013 Just like a New Hip or Shoulder",
@@ -1465,5 +1456,23 @@
     "topic": "inspiring",
     "excerpt": "In 1967, 33 Massachusetts schoolchildren were given a project: write a letter to a Navy corpsman they had never met who was wounded in Vietnam. None of them had any idea of the impact their letters had on the veteran, until his son, almost 60 years later, began searching them out. \u201cI just needed to",
     "added": "2026-12-22"
+  },
+  {
+    "url": "https://www.goodnewsnetwork.org/first-human-trial-to-slash-bad-cholesterol-by-50pt-with-one-crispr-injection",
+    "key": "goodnewsnetwork.org/first-human-trial-to-slash-bad-cholesterol-by-50pt-with-one-crispr-injection",
+    "title": "First Human Trial to Slash Bad Cholesterol by 50% With One Injection of CRISPR Gene-Editing Therapy",
+    "fingerprint": "50 bad cholesterol crispr editing first gene human injection one slash therapy trial",
+    "topic": "health",
+    "excerpt": "A one-time infusion of CRISPR gene editing therapy slashed dangerous cholesterol by 52%, with the patients still experiencing the benefit 12 months after initial treatment, and without side effects. The Cleveland Clinic in Ohio reported that their Phase 1 human trial showed a one-time infusion of a gene-editing therapy using CRISPR-Cas9 was effective and safe",
+    "added": "2026-12-23"
+  },
+  {
+    "url": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life",
+    "key": "goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life",
+    "title": "Ancient Forests Swallowed by the Ocean Have Become \u2018Peat Reefs\u2019 Teeming with Marine Life",
+    "fingerprint": "ancient become forests have life marine ocean peat reefs swallowed teeming",
+    "topic": "science",
+    "excerpt": "Ancient forests that grew on the coast of Mozambique thousands of years ago have been found again beneath the sea, where they now teem with marine life at similar levels of biodiversity to coral reefs. The discovery raises the question of how many more of these hidden \u201cpeat reefs\u201d exist around the world\u2019s coastlines, how",
+    "added": "2026-12-23"
   }
 ]
