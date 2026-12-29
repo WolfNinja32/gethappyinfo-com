@@ -1,23 +1,5 @@
 [
   {
-    "url": "https://www.goodnewsnetwork.org/2-of-the-worlds-largest-rice-producers-ban-toxic-pesticide-linked-to-suicide",
-    "key": "goodnewsnetwork.org/2-of-the-worlds-largest-rice-producers-ban-toxic-pesticide-linked-to-suicide",
-    "title": "2 of the World\u2019s Largest Rice Producers Ban Toxic Pesticide Linked to Suicide",
-    "fingerprint": "ban largest linked pesticide producers rice suicide toxic world",
-    "topic": "health",
-    "excerpt": "The world\u2019s largest and 3rd-largest rice producers have banned an agricultural pesticide linked with cell toxicity and suicide. The decision earned praise from the World Health Organization, which called it \u201cmomentous,\u201d saying in a statement that 1 in 5 suicides globally are believed to be driven by ingestion of toxic pesticides. The chemical in question,",
-    "added": "2026-11-28"
-  },
-  {
-    "url": "https://www.goodnewsnetwork.org/asphalt-artworks-seems-to-make-people-drive-more-safely-new-studies-find",
-    "key": "goodnewsnetwork.org/asphalt-artworks-seems-to-make-people-drive-more-safely-new-studies-find",
-    "title": "Asphalt Artworks Are Making People Drive More Safely, New Studies Find",
-    "fingerprint": "artworks asphalt drive find making more people safely studies",
-    "topic": "science",
-    "excerpt": "Studies examining US road intersections seem to suggest that colorful pavement art paired with other safety improvements make people safer drivers. For example, colorful crosswalks or bike lanes saw 32% fewer car collisions and 52% fewer crashes involving pedestrians and bicyclists. Just as interesting, one of the studies found that drivers were more likely to",
-    "added": "2026-11-28"
-  },
-  {
     "url": "https://www.goodnewsnetwork.org/nanoscale-robots-deliver-lifesaving-treatments-to-brain",
     "key": "goodnewsnetwork.org/nanoscale-robots-deliver-lifesaving-treatments-to-brain",
     "title": "Nanoscale \u2018Robots\u2019 Deliver Lifesaving Treatments to the Brain \u2013Then Biodegrade Afterward",
@@ -1483,5 +1465,50 @@
     "topic": "health",
     "excerpt": "An infant girl with weeks to live from aggressive brain cancer has made a full recovery after her case arrived at the desk of a hospital which had just finished a rigorous study on her form of cancer. The trial had run at St. Jude Children\u2019s Hospital\u2014one of 15 institutions that the family sent the",
     "added": "2026-12-28"
+  },
+  {
+    "url": "https://www.goodnewsnetwork.org/woman-and-her-dog-rescued-by-neighbor-after-getting-swarmed-by-coyotes",
+    "key": "goodnewsnetwork.org/woman-and-her-dog-rescued-by-neighbor-after-getting-swarmed-by-coyotes",
+    "title": "Woman and Her Dog Rescued by Neighbor After Getting Swarmed by Coyotes",
+    "fingerprint": "coyotes dog getting neighbor rescued swarmed woman",
+    "topic": "animals",
+    "excerpt": "\u201cI could have been Jack the Ripper and she was getting in,\u201d said the motorist who saved a woman and her dog from an impending coyote attack. A suburb in Washington state was the stage for what could have been a tragedy red in tooth and claw, as one of Rose Adams\u2019 neighbors found herself",
+    "added": "2026-12-29"
+  },
+  {
+    "url": "https://www.goodnewsnetwork.org/2-of-the-worlds-largest-rice-producers-ban-toxic-pesticide-linked-to-suicide",
+    "key": "goodnewsnetwork.org/2-of-the-worlds-largest-rice-producers-ban-toxic-pesticide-linked-to-suicide",
+    "title": "Two of World\u2019s Largest Rice Producers Ban Toxic Pesticide Linked to Suicide",
+    "fingerprint": "ban largest linked pesticide producers rice suicide toxic two world",
+    "topic": "health",
+    "excerpt": "The world\u2019s largest and 3rd-largest rice producers have banned an agricultural pesticide linked with cell toxicity and suicide. The decision earned praise from the World Health Organization, which called it \u201cmomentous,\u201d saying in a statement that 1 in 5 suicides globally are believed to be driven by ingestion of toxic pesticides. The chemical in question,",
+    "added": "2026-12-29"
+  },
+  {
+    "url": "https://www.goodnewsnetwork.org/lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-once-again",
+    "key": "goodnewsnetwork.org/lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-once-again",
+    "title": "Lost Rivers Buried Beneath London Are Being Brought into the Sunlight Once Again",
+    "fingerprint": "again being beneath brought buried london lost once rivers sunlight",
+    "topic": "earth",
+    "excerpt": "Seeing the transformative effects of bringing back a long-buried stream to the surface of a north London neighborhood, City Hall has unveiled a plan to dig up other \u201clost\u201d waterways in the UK capital. Completed in 2016, the project restored around 500 yards of a tributary of Pymmes Brook that had been hidden under the",
+    "added": "2026-12-29"
+  },
+  {
+    "url": "https://www.goodnewsnetwork.org/new-commercial-ct-scanner-design-cuts-patient-radiation-exposure-by-90",
+    "key": "goodnewsnetwork.org/new-commercial-ct-scanner-design-cuts-patient-radiation-exposure-by-90",
+    "title": "New Commercial CT Scanner Design Cuts Patient Radiation Exposure by 90%",
+    "fingerprint": "90 commercial ct cuts design exposure patient radiation scanner",
+    "topic": "science",
+    "excerpt": "Chinese hospitals have started commercial use of photon-counting CT scanners, a substantially improved form of the technology that reduces a patient\u2019s radiation exposure by up to 90%. Developed by Neusoft Medical Systems after a decade of R&D, hospitals in the far north and southeast of China took delivery of the new medical imager after it",
+    "added": "2026-12-29"
+  },
+  {
+    "url": "https://www.goodnewsnetwork.org/asphalt-artworks-seems-to-make-people-drive-more-safely-new-studies-find",
+    "key": "goodnewsnetwork.org/asphalt-artworks-seems-to-make-people-drive-more-safely-new-studies-find",
+    "title": "Asphalt Artworks Are Making People Drive More Safely, New Studies Find",
+    "fingerprint": "artworks asphalt drive find making more people safely studies",
+    "topic": "science",
+    "excerpt": "Studies examining US road intersections seem to suggest that colorful pavement art paired with other safety improvements make people safer drivers. For example, colorful crosswalks or bike lanes saw 32% fewer car collisions and 52% fewer crashes involving pedestrians and bicyclists. Just as interesting, one of the studies found that drivers were more likely to",
+    "added": "2026-12-29"
   }
 ]
