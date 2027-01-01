@@ -1,23 +1,5 @@
 [
   {
-    "url": "https://www.goodnewsnetwork.org/assistance-dog-receives-dogtorate",
-    "key": "goodnewsnetwork.org/assistance-dog-receives-dogtorate",
-    "title": "Service Dog Receives \u2018Dogtorate,\u2019 for Helping Owner Through University",
-    "fingerprint": "dog dogtorate helping owner receives service through university",
-    "topic": "animals",
-    "excerpt": "When Dr. Jan Hanson walked across the stage to receive her Doctorate in Education from York St John University, her assistance dog McGee walked beside her\u2014wearing a matching navy academic gown with gold trim. The university created a special \u201cDogtor of Education\u201d certificate for the black Lurcher (a mix between a sighthound like a",
-    "added": "2026-12-01"
-  },
-  {
-    "url": "https://www.goodnewsnetwork.org/rubiks-cube-molecule-puts-the-stretch-into-next-gen-semiconductors",
-    "key": "goodnewsnetwork.org/rubiks-cube-molecule-puts-the-stretch-into-next-gen-semiconductors",
-    "title": "\u2018Rubik\u2019s Cube Molecule\u2019 Promises Shapeshifting Semiconductors for Biotechnology",
-    "fingerprint": "biotechnology cube molecule promises rubik semiconductors shapeshifting",
-    "topic": "science",
-    "excerpt": "In a potential eureka moment, Canadian scientists have identified a molecule that is both good at conducting electricity and flexible enough to bend like natural tissues. The result is the makings of a next-generation semiconductor that can reorganize its shape\u2014hence the Rubik\u2019s cube moniker\u2014and significantly advance the efficiency of biotechnology solutions. \u201cIf we want to",
-    "added": "2026-12-01"
-  },
-  {
     "url": "https://www.goodnewsnetwork.org/one-in-a-million-yellow-fish-with-mutated-pigmentation-caught-by-scientists",
     "key": "goodnewsnetwork.org/one-in-a-million-yellow-fish-with-mutated-pigmentation-caught-by-scientists",
     "title": "\u2018One in a Million\u2019 Yellow Fish with Mutated Pigmentation Caught by Scientists",
@@ -1411,5 +1393,41 @@
     "topic": "science",
     "excerpt": "A combination of omega-3 and low-dose aspirin performed about as well as antibiotics in a yearlong study of people with severe gum disease, or periodontitis. It raises the possibility of an alternative treatment for some patients at a time when multiple pathogens are developing resistance to antibiotics. The clinical study run by the S\u00e3o Paulo",
     "added": "2026-12-31"
+  },
+  {
+    "url": "https://www.goodnewsnetwork.org/assistance-dog-receives-dogtorate",
+    "key": "goodnewsnetwork.org/assistance-dog-receives-dogtorate",
+    "title": "Service Dog Receives \u2018Dogtorate,\u2019 for Helping Owner Through University",
+    "fingerprint": "dog dogtorate helping owner receives service through university",
+    "topic": "animals",
+    "excerpt": "When Dr. Jan Hanson walked across the stage to receive her Doctorate in Education from York St John University, her assistance dog McGee walked beside her\u2014wearing a matching navy academic gown with gold trim. The university created a special \u201cDogtor of Education\u201d certificate for the black Lurcher (a mix between a sighthound like a",
+    "added": "2027-01-01"
+  },
+  {
+    "url": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation",
+    "key": "goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation",
+    "title": "Private Landowners in South Africa\u2019s \u2018Flower Kingdom\u2019 Volunteer Their Properties to Conservation",
+    "fingerprint": "africa conservation flower kingdom landowners private properties south volunteer",
+    "topic": "earth",
+    "excerpt": "This year, private landowners voluntarily committed their properties to help create a new suite of protected areas in one of Africa\u2019s most beautiful places, where 70% of its approximately 9,500 plant species are found nowhere else on Earth. Scientists call it a \u201cFloral Kingdom,\u201d a place where every year millions of wildflowers carpet coastal grasslands",
+    "added": "2027-01-01"
+  },
+  {
+    "url": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows",
+    "key": "goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows",
+    "title": "Trees Are Absorbing 25% More Carbon Now Than a Century Ago, 100-year Analysis Shows",
+    "fingerprint": "100 25 absorbing ago analysis carbon century more now shows trees year",
+    "topic": "science",
+    "excerpt": "Since 1901, tree species from around the world have become markedly more efficient at performing photosynthesis, the process by which carbon dioxide is taken in through a plant\u2019s leaves. By measuring over 100 years of tree-ring data across 144 tree species from 500 different forests around the world, an international team of researchers has determined",
+    "added": "2027-01-01"
+  },
+  {
+    "url": "https://www.goodnewsnetwork.org/rubiks-cube-molecule-puts-the-stretch-into-next-gen-semiconductors",
+    "key": "goodnewsnetwork.org/rubiks-cube-molecule-puts-the-stretch-into-next-gen-semiconductors",
+    "title": "\u2018Rubik\u2019s Cube Molecule\u2019 Promises Shapeshifting Semiconductors for Biotechnology",
+    "fingerprint": "biotechnology cube molecule promises rubik semiconductors shapeshifting",
+    "topic": "science",
+    "excerpt": "In a potential eureka moment, Canadian scientists have identified a molecule that is both good at conducting electricity and flexible enough to bend like natural tissues. The result is the makings of a next-generation semiconductor that can reorganize its shape\u2014hence the Rubik\u2019s cube moniker\u2014and significantly advance the efficiency of biotechnology solutions. \u201cIf we want to",
+    "added": "2027-01-01"
   }
 ]
