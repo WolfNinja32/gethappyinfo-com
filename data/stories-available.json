@@ -1,32 +1,5 @@
 [
   {
-    "url": "https://www.goodnewsnetwork.org/one-in-a-million-yellow-fish-with-mutated-pigmentation-caught-by-scientists",
-    "key": "goodnewsnetwork.org/one-in-a-million-yellow-fish-with-mutated-pigmentation-caught-by-scientists",
-    "title": "\u2018One in a Million\u2019 Yellow Fish with Mutated Pigmentation Caught by Scientists",
-    "fingerprint": "caught fish million mutated one pigmentation scientists yellow",
-    "topic": "animals",
-    "excerpt": "Described by US Fish and Wildlife Service biologists as \u201cone-in-a-million,\u201d scientists working on Lake Ontario hooked a native fish with a vibrant yellow pigmentation. It was a burbot\u2014a North American fish that lives in the Great Lakes which typically bears a drab olive or brown coloration. This one, however, had xanthochromism, one of the rarest",
-    "added": "2026-12-02"
-  },
-  {
-    "url": "https://www.goodnewsnetwork.org/b-vitamin-supplement-can-treat-psoriasis",
-    "key": "goodnewsnetwork.org/b-vitamin-supplement-can-treat-psoriasis",
-    "title": "B-Vitamin Supplement Can Treat Psoriasis, a Skin Condition with No Cure",
-    "fingerprint": "can condition cure psoriasis skin supplement treat vitamin",
-    "topic": "health",
-    "excerpt": "New research suggests a common skin disease with no cure could be treated with nutritional supplements. The B vitamin derivative showed \u201cencouraging\u201d results for reducing psoriasis symptoms in studies with both humans and mice. Psoriasis causes a rash with itchy, scaly patches, most often on the knees, elbows, and around the waist\u2014and the autoimmune condition",
-    "added": "2026-12-02"
-  },
-  {
-    "url": "https://www.goodnewsnetwork.org/hero-support-dog-saves-husbands-life-after-alerting-deaf-owner-to-deadly-fall",
-    "key": "goodnewsnetwork.org/hero-support-dog-saves-husbands-life-after-alerting-deaf-owner-to-deadly-fall",
-    "title": "Hero Support Dog Saves Husband\u2019s Life After Alerting Deaf Owner to His Deadly Midnight Fall Down Stairs",
-    "fingerprint": "alerting deadly deaf dog fall hero husband life midnight owner saves stairs support",
-    "topic": "animals",
-    "excerpt": "A deaf woman says her support dog saved her husband\u2019s life after he fell down the stairs\u2014by waking her from a dead sleep to insist something was wrong. Sandra Donally was alerted by her clever pup after husband Gary tumbled down the stairs in the middle of the night and was left bleeding and unconscious.",
-    "added": "2026-12-03"
-  },
-  {
     "url": "https://www.goodnewsnetwork.org/nonprofit-aims-to-restore-native-ecosystem-on-80-pacific-islands-thanks-to-government-giving",
     "key": "goodnewsnetwork.org/nonprofit-aims-to-restore-native-ecosystem-on-80-pacific-islands-thanks-to-government-giving",
     "title": "A $23 Million Boost to Protect Pacific Island Ecosystems Threatened by Invasive Species",
@@ -1429,5 +1402,32 @@
     "topic": "science",
     "excerpt": "In a potential eureka moment, Canadian scientists have identified a molecule that is both good at conducting electricity and flexible enough to bend like natural tissues. The result is the makings of a next-generation semiconductor that can reorganize its shape\u2014hence the Rubik\u2019s cube moniker\u2014and significantly advance the efficiency of biotechnology solutions. \u201cIf we want to",
     "added": "2027-01-01"
+  },
+  {
+    "url": "https://www.goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century",
+    "key": "goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century",
+    "title": "These Little Balls of Fur and Fury Are Breeding in England for the First Time in a Century",
+    "fingerprint": "balls breeding century england first fur fury little time",
+    "topic": "animals",
+    "excerpt": "European wildcats have bred in the English countryside for the first time in more than a century, producing kittens in Somerset after 36 animals were released into local woodlands last year. The young cats were spotted by trail cameras in the Forest of Selwood, where the population appears to be thriving and spreading naturally. Since",
+    "added": "2027-01-02"
+  },
+  {
+    "url": "https://www.goodnewsnetwork.org/one-in-a-million-yellow-fish-with-mutated-pigmentation-caught-by-scientists",
+    "key": "goodnewsnetwork.org/one-in-a-million-yellow-fish-with-mutated-pigmentation-caught-by-scientists",
+    "title": "\u2018One in a Million\u2019 Yellow Fish with Mutated Pigmentation Caught by Scientists",
+    "fingerprint": "caught fish million mutated one pigmentation scientists yellow",
+    "topic": "animals",
+    "excerpt": "Described by US Fish and Wildlife Service biologists as \u201cone-in-a-million,\u201d scientists working on Lake Ontario hooked a native fish with a vibrant yellow pigmentation. It was a burbot\u2014a North American fish that lives in the Great Lakes which typically bears a drab olive or brown coloration. This one, however, had xanthochromism, one of the rarest",
+    "added": "2027-01-02"
+  },
+  {
+    "url": "https://www.goodnewsnetwork.org/b-vitamin-supplement-can-treat-psoriasis",
+    "key": "goodnewsnetwork.org/b-vitamin-supplement-can-treat-psoriasis",
+    "title": "B-Vitamin Supplement Can Treat Psoriasis, a Skin Condition with No Cure",
+    "fingerprint": "can condition cure psoriasis skin supplement treat vitamin",
+    "topic": "health",
+    "excerpt": "New research suggests a common skin disease with no cure could be treated with nutritional supplements. The B vitamin derivative showed \u201cencouraging\u201d results for reducing psoriasis symptoms in studies with both humans and mice. Psoriasis causes a rash with itchy, scaly patches, most often on the knees, elbows, and around the waist\u2014and the autoimmune condition",
+    "added": "2027-01-02"
   }
 ]
